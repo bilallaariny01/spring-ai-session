@@ -46,6 +46,7 @@ import org.springframework.test.context.jdbc.Sql;
 import org.springframework.test.context.jdbc.Sql.ExecutionPhase;
 import org.springframework.test.context.junit.jupiter.SpringJUnitConfig;
 
+
 import org.testcontainers.oracle.OracleContainer;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -54,13 +55,14 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 /**
  * Oracle integration tests for {@link JdbcSessionRepository}.
  */
+
 @SpringJUnitConfig
 @Sql(scripts = "classpath:org/springframework/ai/session/jdbc/schema-oracle.sql",
 		executionPhase = ExecutionPhase.BEFORE_TEST_CLASS)
 @ContextConfiguration(classes = OracleJdbcSessionRepositoryTests.TestConfig.class)
 class OracleJdbcSessionRepositoryTests {
 
-	private static final OracleContainer ORACLE_CONTAINER = new OracleContainer("gvenzl/oracle-free:23-slim-faststart");
+	private static final OracleContainer ORACLE_CONTAINER = new OracleContainer("gvenzl/oracle-free:23-faststart");
 
 	static {
 		ORACLE_CONTAINER.start();
