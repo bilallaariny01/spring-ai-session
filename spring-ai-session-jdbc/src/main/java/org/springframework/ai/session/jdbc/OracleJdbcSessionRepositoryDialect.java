@@ -66,7 +66,7 @@ public class OracleJdbcSessionRepositoryDialect implements JdbcSessionRepository
 	 */
 	@Override
 	public String getKeywordFilterFragment() {
-		return "AND LOWER(COALESCE(e.message_content, '')) LIKE ?";
+		return "AND LOWER(COALESCE(e.message_content, TO_CLOB(''))) LIKE ?";
 	}
 
 	/**

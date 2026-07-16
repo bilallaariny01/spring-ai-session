@@ -18,7 +18,7 @@ CREATE TABLE AI_SESSION_EVENT (
       session_id      VARCHAR2(255 CHAR) NOT NULL,
       timestamp       TIMESTAMP          NOT NULL,
       message_type    VARCHAR2(20 CHAR)   NOT NULL,
-      message_content  VARCHAR2(4000 CHAR),
+      message_content  CLOB,
       message_data    JSON,
       synthetic       NUMBER(1)          DEFAULT 0 NOT NULL,
       branch          VARCHAR2(500 CHAR),

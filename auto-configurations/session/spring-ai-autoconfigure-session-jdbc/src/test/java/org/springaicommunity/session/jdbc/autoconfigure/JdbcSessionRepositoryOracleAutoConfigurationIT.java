@@ -45,7 +45,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  */
 class JdbcSessionRepositoryOracleAutoConfigurationIT {
 
-	private static final OracleContainer ORACLE_CONTAINER = new OracleContainer("gvenzl/oracle-free:23-slim-faststart");
+	private static final OracleContainer ORACLE_CONTAINER = new OracleContainer("gvenzl/oracle-free:23-faststart");
 
 	static {
 		ORACLE_CONTAINER.start();
